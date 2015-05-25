@@ -1,0 +1,1 @@
+* Wordpress & Mediawiki config needs to be changed: DB Server from "localhost" to "mysql" due to container linking.
